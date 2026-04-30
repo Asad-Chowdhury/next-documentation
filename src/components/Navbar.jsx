@@ -12,6 +12,9 @@ const Header = () => {
       <li>
         <Link href="/documentation-bangla">Documentation Bangla</Link>
       </li>
+      <li>
+        <Link href="/dragon-news-doc">Dragon News Doc</Link>
+      </li>
     </div>
   );
   return (
